@@ -4,13 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "cd frontend && vite",
-    "build": "cd frontend && vite build",
-    "build:dev": "cd frontend && vite build --mode development",
-    "lint": "cd frontend && eslint .",
-    "preview": "cd frontend && vite preview",
-    "test": "cd frontend && vitest run",
-    "test:watch": "cd frontend && vitest"
+    "dev": "vite",
+    "build": "vite build",
+    "build:dev": "vite build --mode development",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
